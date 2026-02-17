@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coming Soon</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Roboto&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="neon">COMING SOON</h1>
+    <p class="typewriter">Something amazing is on the way...</p>
+    <button class="btn" id="openModalBtn">Notify Me</button>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h2>Get Notified</h2>
+      <input type="email" placeholder="Enter your email" aria-label="Email">
+      <button class="btn">Submit</button>
+      <span class="close" id="closeModalBtn">Close</span>
+    </div>
+  </div>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <img src="https://picsum.photos/400/500?1">
+    <img src="https://picsum.photos/400/300?2">
+    <img src="https://picsum.photos/400/600?3">
+    <img src="https://picsum.photos/400/350?4">
+    <img src="https://picsum.photos/400/450?5">
+    <img src="https://picsum.photos/400/550?6">
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
